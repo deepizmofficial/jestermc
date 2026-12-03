@@ -34,7 +34,7 @@ jobs:
           }
 
       - name: Build EXE with PyInstaller
-        run: pyinstaller --onefile --clean --name=JesterXLauncher --hidden-import=win32crypt --hidden-import=win32api --hidden-import=win32con --hidden-import=Crypto.Cipher.AES --collect-all=win32 --collect-all=Crypto --collect-all=colorama --icon=icon.ico jester.py
+        run: pyinstaller --onefile --clean --name=JesterXLauncher --hidden-import=win32crypt --hidden-import=win32api --hidden-import=win32con --hidden-import=Crypto.Cipher.AES --collect-all=win32 --collect-all=Crypto --collect-all=colorama --icon=icon.ico JesterXLauncher.py
 
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
